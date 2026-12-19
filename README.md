@@ -22,27 +22,31 @@
 <h2 align="center">Open Source Contributions</h2>
 
 <details open>
-<summary><b>View All 17 Merged Upstream Pull Requests</b></summary>
+<summary><b>View All 21 Merged Upstream Pull Requests</b></summary>
 
 | # | Repository | PR | Functional Scope | Merge Date | Merge Commit |
 |:---:|---|:---:|---|:---:|:---:|
-| 1 | `NVIDIA/aicr` | [#4218](https://github.com/NVIDIA/aicr/pull/4218) | `fix(recipes): pin DCGM operands on OpenShift` | 2026-12-12 | `58d9ca9f` |
-| 2 | `JetBrains/thinkrail` | [#1624](https://github.com/JetBrains/thinkrail/pull/1624) | `fix(server): refuse NTFS aliases of .git in the file API` | 2026-12-07 | `fcce432f` |
-| 3 | `NVIDIA/aicr` | [#4128](https://github.com/NVIDIA/aicr/pull/4128) | `docs(skills): document VEX subcomponents in aicr-managing-openvex` | 2026-12-02 | `c7485a92` |
-| 4 | `JetBrains/thinkrail` | [#1538](https://github.com/JetBrains/thinkrail/pull/1538) | `test(shared): skip POSIX-only Central and shell-env tests on Windows` | 2026-12-01 | `56fa9150` |
-| 5 | `NVIDIA/aicr` | [#4073](https://github.com/NVIDIA/aicr/pull/4073) | `fix(install): fail closed when provenance verification fails` | 2026-11-30 | `07660473` |
-| 6 | `JetBrains/thinkrail` | [#1543](https://github.com/JetBrains/thinkrail/pull/1543) | `fix(web): fetch origin at most once per five minutes on window focus` | 2026-11-30 | `39465b0d` |
-| 7 | `JetBrains/thinkrail` | [#1511](https://github.com/JetBrains/thinkrail/pull/1511) | `fix(extension-sdk): report build paths with forward slashes on Windows` | 2026-11-25 | `febb0b03` |
-| 8 | `openslop/openslop` | [#1325](https://github.com/openslop/openslop/pull/1325) | `feat(ui): Export button says why it is greyed out (part of #812)` | 2026-11-22 | `6baa4b56` |
-| 9 | `openslop/openslop` | [#1323](https://github.com/openslop/openslop/pull/1323) | `fix: 480p renders whole, even pixel dimensions (fixes #1319)` | 2026-11-20 | `f8376871` |
-| 10 | `JetBrains/thinkrail` | [#1412](https://github.com/JetBrains/thinkrail/pull/1412) | `test(ui): normalize source paths in the IME guard test on Windows` | 2026-11-18 | `e632a12c` |
-| 11 | `JetBrains/thinkrail` | [#1409](https://github.com/JetBrains/thinkrail/pull/1409) | `fix(pi-subagents): accept only plain decimal max_turns` | 2026-11-18 | `5b8171bd` |
-| 12 | `JetBrains/thinkrail` | [#1125](https://github.com/JetBrains/thinkrail/pull/1125) | `fix(cli): reject empty/non-decimal --port and --host, ignore invalid env values` | 2026-11-06 | `519286be` |
-| 13 | `JetBrains/thinkrail` | [#1190](https://github.com/JetBrains/thinkrail/pull/1190) | `fix(web): parse THINKRAIL_WEB_PORT and THINKRAIL_PORT strictly in vite config` | 2026-11-05 | `a0fccdc9` |
-| 14 | `JetBrains/thinkrail` | [#1156](https://github.com/JetBrains/thinkrail/pull/1156) | `fix(dev): parse THINKRAIL_PORT strictly in the dev launchers` | 2026-11-05 | `8cd11e67` |
-| 15 | `SuiteCRM/SuiteCRM` | [#10913](https://github.com/SuiteCRM/SuiteCRM/pull/10913) | `Fixed #10907 - Remove unintended < symbol from SuiteCRM trademark notice` | 2026-10-29 | `ccb02b1e` |
-| 16 | `mlflow/mlflow` | [#25829](https://github.com/mlflow/mlflow/pull/25829) | `fix: treat .ipynb notebooks as text/plain in artifact preview` | 2026-09-22 | `7e221982` |
-| 17 | `K-Tanish/symptom-assist` | [#18](https://github.com/K-Tanish/symptom-assist/pull/18) | `Fix: Improve Groq API error handling with retry logic (Fixes Bug #2)` | 2026-04-20 | `e656cbf9` |
+| 1 | `NVIDIA/aicr` | [#4392](https://github.com/NVIDIA/aicr/pull/4392) | `fix(evidence): accept the bundle recipe digest in the staleness gate` | 2026-12-18 | `b0455337` |
+| 2 | `openvinotoolkit/openvino` | [#38264](https://github.com/openvinotoolkit/openvino/pull/38264) | `Fix out-of-bounds read in LayoutUtils::find_permutation` | 2026-12-18 | `9b01fd90` |
+| 3 | `JetBrains/thinkrail` | [#1671](https://github.com/JetBrains/thinkrail/pull/1671) | `test(pi-dag): skip chmod-based fault tests on Windows` | 2026-12-16 | `1f9aa37a` |
+| 4 | `mlflow/mlflow` | [#26338](https://github.com/mlflow/mlflow/pull/26338) | `Treat .jsonl and .env files as text/plain in mime type detection` | 2026-12-15 | `57e9d2f4` |
+| 5 | `NVIDIA/aicr` | [#4218](https://github.com/NVIDIA/aicr/pull/4218) | `fix(recipes): pin DCGM operands on OpenShift` | 2026-12-12 | `58d9ca9f` |
+| 6 | `JetBrains/thinkrail` | [#1624](https://github.com/JetBrains/thinkrail/pull/1624) | `fix(server): refuse NTFS aliases of .git in the file API` | 2026-12-07 | `fcce432f` |
+| 7 | `NVIDIA/aicr` | [#4128](https://github.com/NVIDIA/aicr/pull/4128) | `docs(skills): document VEX subcomponents in aicr-managing-openvex` | 2026-12-02 | `c7485a92` |
+| 8 | `JetBrains/thinkrail` | [#1538](https://github.com/JetBrains/thinkrail/pull/1538) | `test(shared): skip POSIX-only Central and shell-env tests on Windows` | 2026-12-01 | `56fa9150` |
+| 9 | `NVIDIA/aicr` | [#4073](https://github.com/NVIDIA/aicr/pull/4073) | `fix(install): fail closed when provenance verification fails` | 2026-11-30 | `07660473` |
+| 10 | `JetBrains/thinkrail` | [#1543](https://github.com/JetBrains/thinkrail/pull/1543) | `fix(web): fetch origin at most once per five minutes on window focus` | 2026-11-30 | `39465b0d` |
+| 11 | `JetBrains/thinkrail` | [#1511](https://github.com/JetBrains/thinkrail/pull/1511) | `fix(extension-sdk): report build paths with forward slashes on Windows` | 2026-11-25 | `febb0b03` |
+| 12 | `openslop/openslop` | [#1325](https://github.com/openslop/openslop/pull/1325) | `feat(ui): Export button says why it is greyed out (part of #812)` | 2026-11-22 | `6baa4b56` |
+| 13 | `openslop/openslop` | [#1323](https://github.com/openslop/openslop/pull/1323) | `fix: 480p renders whole, even pixel dimensions (fixes #1319)` | 2026-11-20 | `f8376871` |
+| 14 | `JetBrains/thinkrail` | [#1412](https://github.com/JetBrains/thinkrail/pull/1412) | `test(ui): normalize source paths in the IME guard test on Windows` | 2026-11-18 | `e632a12c` |
+| 15 | `JetBrains/thinkrail` | [#1409](https://github.com/JetBrains/thinkrail/pull/1409) | `fix(pi-subagents): accept only plain decimal max_turns` | 2026-11-18 | `5b8171bd` |
+| 16 | `JetBrains/thinkrail` | [#1125](https://github.com/JetBrains/thinkrail/pull/1125) | `fix(cli): reject empty/non-decimal --port and --host, ignore invalid env values` | 2026-11-06 | `519286be` |
+| 17 | `JetBrains/thinkrail` | [#1190](https://github.com/JetBrains/thinkrail/pull/1190) | `fix(web): parse THINKRAIL_WEB_PORT and THINKRAIL_PORT strictly in vite config` | 2026-11-05 | `a0fccdc9` |
+| 18 | `JetBrains/thinkrail` | [#1156](https://github.com/JetBrains/thinkrail/pull/1156) | `fix(dev): parse THINKRAIL_PORT strictly in the dev launchers` | 2026-11-05 | `8cd11e67` |
+| 19 | `SuiteCRM/SuiteCRM` | [#10913](https://github.com/SuiteCRM/SuiteCRM/pull/10913) | `Fixed #10907 - Remove unintended < symbol from SuiteCRM trademark notice` | 2026-10-29 | `ccb02b1e` |
+| 20 | `mlflow/mlflow` | [#25829](https://github.com/mlflow/mlflow/pull/25829) | `fix: treat .ipynb notebooks as text/plain in artifact preview` | 2026-09-22 | `7e221982` |
+| 21 | `K-Tanish/symptom-assist` | [#18](https://github.com/K-Tanish/symptom-assist/pull/18) | `Fix: Improve Groq API error handling with retry logic (Fixes Bug #2)` | 2026-04-20 | `e656cbf9` |
 
 </details>
 
