@@ -60,25 +60,25 @@
 
 | # | Repository | Issue | Title | Status | Opened |
 |:---:|---|:---:|---|:---:|:---:|
-| 1 | `NVIDIA/aicr` | [#4340](https://github.com/NVIDIA/aicr/issues/4340) | `slinky-slurm Application stuck at sync Unknown on Argo CD 3.6: chart regenerates its immutable auth-jwt Secret on every render` | ✅ Resolved | 2026-12-11 |
-| 2 | `JetBrains/thinkrail` | [#1510](https://github.com/JetBrains/thinkrail/issues/1510) | `extension-sdk: build output and error paths use backslashes on Windows` | ✅ Resolved | 2026-11-24 |
-| 3 | `dsx-ai-factory/nvke` | [#2429](https://github.com/dsx-ai-factory/nvke/issues/2429) | `bug(agent): downloadAndExtractFromHTTP ignores the archive Close error before extracting` | 🔓 Open | 2026-11-23 |
-| 4 | `JetBrains/thinkrail` | [#1411](https://github.com/JetBrains/thinkrail/issues/1411) | `ui: IME key-handler guard test fails on Windows because source paths use backslashes` | ✅ Resolved | 2026-11-16 |
-| 5 | `JetBrains/thinkrail` | [#1406](https://github.com/JetBrains/thinkrail/issues/1406) | `pi-subagents: max_turns accepts partial numbers like "3abc" or "1.5"` | ✅ Resolved | 2026-11-16 |
-| 6 | `kubernetes/kubernetes` | [#144197](https://github.com/kubernetes/kubernetes/issues/144197) | `kubectl describe service silently shows Endpoints: <none> when listing EndpointSlices fails` | ✅ Resolved | 2026-11-16 |
-| 7 | `JetBrains/thinkrail` | [#1155](https://github.com/JetBrains/thinkrail/issues/1155) | `Dev launchers accept invalid THINKRAIL_PORT values (empty, 0x10, abc)` | ✅ Resolved | 2026-11-02 |
-| 8 | `open-telemetry/opentelemetry-collector-contrib` | [#51810](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/51810) | `[receiver/awsecscontainermetricsreceiver] getResourceFromARN panics on malformed TaskARN` | ✅ Resolved | 2026-10-06 |
-| 9 | `open-telemetry/opentelemetry-collector-contrib` | [#51759](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/51759) | `[pkg/translator/faro] Malformed browser_brand_N value panics the Faro exporter` | ✅ Resolved | 2026-10-05 |
-| 10 | `aden-hive/hive` | [#7473](https://github.com/aden-hive/hive/issues/7473) | `safe_eval: sequence repetition (str/list/bytes * int) is not bounded, unlike **` | 🔓 Open | 2026-09-20 |
-| 11 | `mlflow/mlflow` | [#25710](https://github.com/mlflow/mlflow/issues/25710) | `[BUG] .ipynb notebook artifacts are served as application/octet-stream instead of text/plain` | ✅ Resolved | 2026-09-08 |
-| 12 | `ORCID/ORCID-Source` | [#7672](https://github.com/ORCID/ORCID-Source/issues/7672) | `Sensitive OAuth secrets exposed via toString() logging` | 🔓 Open | 2026-09-06 |
-| 13 | `elastic/elasticsearch` | [#158618](https://github.com/elastic/elasticsearch/issues/158618) | `SourceFilter forces slow path for wildcard excludes due to Jackson 2.14 workaround` | 🔓 Open | 2026-09-06 |
-| 14 | `elastic/elasticsearch` | [#158615](https://github.com/elastic/elasticsearch/issues/158615) | `Setting.listSetting two-argument fallback overload has a known-broken getRaw call` | ✅ Resolved | 2026-09-06 |
-| 15 | `uditt490-pixel/YuvaHub` | [#403](https://github.com/uditt490-pixel/YuvaHub/issues/403) | `[CRITICAL BUG]: Inconsistent Error Handling in Background Services + Missing Error Recovery Mechanism` | 🔓 Open | 2026-07-24 |
-| 16 | `K-Tanish/symptom-assist` | [#9](https://github.com/K-Tanish/symptom-assist/issues/9) | `Vulnerability - No Input Validation on Chat Messages` | ✅ Resolved | 2026-04-19 |
-| 17 | `K-Tanish/symptom-assist` | [#8](https://github.com/K-Tanish/symptom-assist/issues/8) | `API Rate Limiting Handling Incomplete` | ✅ Resolved | 2026-04-19 |
-| 18 | `ExtensionShield/ExtensionShield` | [#186](https://github.com/ExtensionShield/ExtensionShield/issues/186) | `Handle non-numeric manifest icon keys in icon selection fallback` | ✅ Resolved | 2026-04-04 |
-| 19 | `LeetCode-Feedback/LeetCode-Feedback` | [#34603](https://github.com/LeetCode-Feedback/LeetCode-Feedback/issues/34603) | `Missing Test Case - 1154. Day of the Year` | ✅ Resolved | 2026-01-08 |
+| 1 | `NVIDIA/aicr` | [#4340](https://github.com/NVIDIA/aicr/issues/4340) | `slinky-slurm Application stuck at sync Unknown on Argo CD 3.6: chart regenerates its immutable auth-jwt Secret on every render` | Resolved | 2026-12-11 |
+| 2 | `JetBrains/thinkrail` | [#1510](https://github.com/JetBrains/thinkrail/issues/1510) | `extension-sdk: build output and error paths use backslashes on Windows` | Resolved | 2026-11-24 |
+| 3 | `dsx-ai-factory/nvke` | [#2429](https://github.com/dsx-ai-factory/nvke/issues/2429) | `bug(agent): downloadAndExtractFromHTTP ignores the archive Close error before extracting` | Open | 2026-11-23 |
+| 4 | `JetBrains/thinkrail` | [#1411](https://github.com/JetBrains/thinkrail/issues/1411) | `ui: IME key-handler guard test fails on Windows because source paths use backslashes` | Resolved | 2026-11-16 |
+| 5 | `JetBrains/thinkrail` | [#1406](https://github.com/JetBrains/thinkrail/issues/1406) | `pi-subagents: max_turns accepts partial numbers like "3abc" or "1.5"` | Resolved | 2026-11-16 |
+| 6 | `kubernetes/kubernetes` | [#144197](https://github.com/kubernetes/kubernetes/issues/144197) | `kubectl describe service silently shows Endpoints: <none> when listing EndpointSlices fails` | Resolved | 2026-11-16 |
+| 7 | `JetBrains/thinkrail` | [#1155](https://github.com/JetBrains/thinkrail/issues/1155) | `Dev launchers accept invalid THINKRAIL_PORT values (empty, 0x10, abc)` | Resolved | 2026-11-02 |
+| 8 | `open-telemetry/opentelemetry-collector-contrib` | [#51810](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/51810) | `[receiver/awsecscontainermetricsreceiver] getResourceFromARN panics on malformed TaskARN` | Resolved | 2026-10-06 |
+| 9 | `open-telemetry/opentelemetry-collector-contrib` | [#51759](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/51759) | `[pkg/translator/faro] Malformed browser_brand_N value panics the Faro exporter` | Resolved | 2026-10-05 |
+| 10 | `aden-hive/hive` | [#7473](https://github.com/aden-hive/hive/issues/7473) | `safe_eval: sequence repetition (str/list/bytes * int) is not bounded, unlike **` | Open | 2026-09-20 |
+| 11 | `mlflow/mlflow` | [#25710](https://github.com/mlflow/mlflow/issues/25710) | `[BUG] .ipynb notebook artifacts are served as application/octet-stream instead of text/plain` | Resolved | 2026-09-08 |
+| 12 | `ORCID/ORCID-Source` | [#7672](https://github.com/ORCID/ORCID-Source/issues/7672) | `Sensitive OAuth secrets exposed via toString() logging` | Open | 2026-09-06 |
+| 13 | `elastic/elasticsearch` | [#158618](https://github.com/elastic/elasticsearch/issues/158618) | `SourceFilter forces slow path for wildcard excludes due to Jackson 2.14 workaround` | Open | 2026-09-06 |
+| 14 | `elastic/elasticsearch` | [#158615](https://github.com/elastic/elasticsearch/issues/158615) | `Setting.listSetting two-argument fallback overload has a known-broken getRaw call` | Resolved | 2026-09-06 |
+| 15 | `uditt490-pixel/YuvaHub` | [#403](https://github.com/uditt490-pixel/YuvaHub/issues/403) | `[CRITICAL BUG]: Inconsistent Error Handling in Background Services + Missing Error Recovery Mechanism` | Open | 2026-07-24 |
+| 16 | `K-Tanish/symptom-assist` | [#9](https://github.com/K-Tanish/symptom-assist/issues/9) | `Vulnerability - No Input Validation on Chat Messages` | Resolved | 2026-04-19 |
+| 17 | `K-Tanish/symptom-assist` | [#8](https://github.com/K-Tanish/symptom-assist/issues/8) | `API Rate Limiting Handling Incomplete` | Resolved | 2026-04-19 |
+| 18 | `ExtensionShield/ExtensionShield` | [#186](https://github.com/ExtensionShield/ExtensionShield/issues/186) | `Handle non-numeric manifest icon keys in icon selection fallback` | Resolved | 2026-04-04 |
+| 19 | `LeetCode-Feedback/LeetCode-Feedback` | [#34603](https://github.com/LeetCode-Feedback/LeetCode-Feedback/issues/34603) | `Missing Test Case - 1154. Day of the Year` | Resolved | 2026-01-08 |
 
 </details>
 
